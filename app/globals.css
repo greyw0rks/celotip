@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --celo-green: #35D07F;
+  --celo-gold: #FBCC5C;
+  --celo-purple: #6C4FA3;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 16px);
+}
